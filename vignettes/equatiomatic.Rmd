@@ -30,7 +30,9 @@ extract_eq(penguins_lm)
 ```
 
 The purpose of [{equatiomatic}](https://datalorax.github.io/equatiomatic/) is to help you go from model output, like the `lm()` output above,
-to the equation we just saw. As we detail in this vignette, {equatiomatic} provides the underlying equation corresponding to the statistical model output. It does this through the use of the TeX equation formatting system, which can then be included in documents written in a number of formats, including (importantly) R Markdown or Quarto documents rendered to either HTML or PDF formats.
+to the equation we just saw. As we detail in this vignette, {equatiomatic} provides the underlying equation corresponding to the statistical model output.[^citation] It does this through the use of the TeX equation formatting system, which can then be included in documents written in a number of formats, including (importantly) R Markdown or Quarto documents rendered to either HTML or PDF formats.
+
+[^citation]: To reference this vignette, cite [Introduction to {equatiomatic}](https://datalorax.github.io/equatiomatic/articles/equatiomatic.html) by title and URL. Run `citation("equatiomatic")` in R for the package citation, including the authors and version you used.
 
 # Example Usage
 
